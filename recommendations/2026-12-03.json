@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T02:17:45+00:00",
+ "inputs": {
+  "sporttery_calc": "calc__2026-12-03T02-17-03-465Z.json",
+  "sporttery_fetched_at": "2026-12-03 02:17:03.466000+00:00",
+  "odds_api_stamp": "2026-12-03T02-17-03-465Z.json",
+  "odds_fetched_at": "2026-12-03 02:17:17.520000+00:00",
+  "gap_minutes": 0.2
+ },
+ "coverage": {
+  "selling_focus": 1,
+  "matched": 1,
+  "unmatched": []
+ },
+ "tickets": [],
+ "legs": [
+  {
+   "match_id": 2043199,
+   "num": "周四002",
+   "league": "英超",
+   "home": "热刺",
+   "away": "富勒姆",
+   "kickoff": "12-04 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "胜平负",
+   "pick": "主胜",
+   "sp": 1.62,
+   "p": 0.5485,
+   "ev": -0.1114,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043199,
+   "num": "周四002",
+   "league": "英超",
+   "home": "热刺",
+   "away": "富勒姆",
+   "kickoff": "12-04 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "胜平负",
+   "pick": "平",
+   "sp": 3.6,
+   "p": 0.2504,
+   "ev": -0.0987,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043199,
+   "num": "周四002",
+   "league": "英超",
+   "home": "热刺",
+   "away": "富勒姆",
+   "kickoff": "12-04 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "胜平负",
+   "pick": "客胜",
+   "sp": 4.1,
+   "p": 0.2011,
+   "ev": -0.1754,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043199,
+   "num": "周四002",
+   "league": "英超",
+   "home": "热刺",
+   "away": "富勒姆",
+   "kickoff": "12-04 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "让球(-1)",
+   "pick": "主胜",
+   "sp": 2.95,
+   "p": 0.295,
+   "ev": -0.1297,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.6,
+    0.85
+   ]
+  },
+  {
+   "match_id": 2043199,
+   "num": "周四002",
+   "league": "英超",
+   "home": "热刺",
+   "away": "富勒姆",
+   "kickoff": "12-04 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "让球(-1)",
+   "pick": "平",
+   "sp": 3.45,
+   "p": 0.2558,
+   "ev": -0.1174,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.6,
+    0.85
+   ]
+  },
+  {
+   "match_id": 2043199,
+   "num": "周四002",
+   "league": "英超",
+   "home": "热刺",
+   "away": "富勒姆",
+   "kickoff": "12-04 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "让球(-1)",
+   "pick": "客胜",
+   "sp": 1.96,
+   "p": 0.4492,
+   "ev": -0.1197,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.6,
+    0.85
+   ]
+  }
+ ]
+}
