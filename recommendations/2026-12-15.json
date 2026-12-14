@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-14T21:44:16+00:00",
+ "inputs": {
+  "sporttery_calc": "calc__2026-12-14T21-39-22-821Z.json",
+  "sporttery_fetched_at": "2026-12-14 21:39:27.461000+00:00",
+  "odds_api_stamp": "2026-12-14T21-43-38-237Z.json",
+  "odds_fetched_at": "2026-12-14 21:43:44.671000+00:00",
+  "gap_minutes": 4.3
+ },
+ "coverage": {
+  "selling_focus": 0,
+  "matched": 0,
+  "unmatched": []
+ },
+ "tickets": [],
+ "legs": []
+}
