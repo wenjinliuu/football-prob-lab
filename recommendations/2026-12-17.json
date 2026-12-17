@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T04:17:51+00:00",
+ "inputs": {
+  "sporttery_calc": "calc__2026-12-17T04-17-11-683Z.json",
+  "sporttery_fetched_at": "2026-12-17 04:17:11.684000+00:00",
+  "odds_api_stamp": "2026-12-17T04-17-11-683Z.json",
+  "odds_fetched_at": "2026-12-17 04:17:24.174000+00:00",
+  "gap_minutes": 0.2
+ },
+ "coverage": {
+  "selling_focus": 8,
+  "matched": 4,
+  "unmatched": [
+   {
+    "num": "周四002",
+    "league": "欧协联",
+    "home": "特温特",
+    "away": "阿拉木图"
+   },
+   {
+    "num": "周四003",
+    "league": "欧协联",
+    "home": "中日德兰",
+    "away": "斯海杜克"
+   },
+   {
+    "num": "周四005",
+    "league": "欧协联",
+    "home": "北西兰",
+    "away": "库奥皮奥"
+   },
+   {
+    "num": "周四007",
+    "league": "欧协联",
+    "home": "根特",
+    "away": "布兰"
+   }
+  ]
+ },
+ "tickets": [
+  {
+   "type": "娱乐·2串1（稳）",
+   "stake": 2,
+   "legs": [
+    {
+     "match_id": 2043495,
+     "num": "周四006",
+     "league": "欧协联",
+     "match": "摩纳哥 vs 红色小鬼",
+     "kickoff": "12-18 04:00",
+     "pool": "让球(-3)",
+     "pick": "客胜",
+     "sp": 2.86,
+     "p": 0.3692,
+     "ev": 0.056,
+     "min_sp": 2.49
+    },
+    {
+     "match_id": 2043500,
+     "num": "周四004",
+     "league": "欧协联",
+     "match": "亚特兰大 vs 米亚尔比",
+     "kickoff": "12-18 04:00",
+     "pool": "让球(-2)",
+     "pick": "客胜",
+     "sp": 2.63,
+     "p": 0.3709,
+     "ev": -0.0247,
+     "min_sp": 2.48
+    }
+   ],
+   "odds": 7.52,
+   "payout": 15.04,
+   "p_win": 0.13692911,
+   "ev": 0.03,
+   "tier": "fun"
+  },
+  {
+   "type": "娱乐·3串1（稳）",
+   "stake": 2,
+   "legs": [
+    {
+     "match_id": 2043495,
+     "num": "周四006",
+     "league": "欧协联",
+     "match": "摩纳哥 vs 红色小鬼",
+     "kickoff": "12-18 04:00",
+     "pool": "让球(-3)",
+     "pick": "客胜",
+     "sp": 2.86,
+     "p": 0.3692,
+     "ev": 0.056,
+     "min_sp": 2.49
+    },
+    {
+     "match_id": 2043500,
+     "num": "周四004",
+     "league": "欧协联",
+     "match": "亚特兰大 vs 米亚尔比",
+     "kickoff": "12-18 04:00",
+     "pool": "让球(-2)",
+     "pick": "客胜",
+     "sp": 2.63,
+     "p": 0.3709,
+     "ev": -0.0247,
+     "min_sp": 2.48
+    },
+    {
+     "match_id": 2043497,
+     "num": "周四001",
+     "league": "欧协联",
+     "match": "贝红星 vs 特拉布宗",
+     "kickoff": "12-18 04:00",
+     "pool": "胜平负",
+     "pick": "主胜",
+     "sp": 2.11,
+     "p": 0.4396,
+     "ev": -0.0724,
+     "min_sp": 2.09
+    }
+   ],
+   "odds": 15.87,
+   "payout": 31.74,
+   "p_win": 0.06019373,
+   "ev": -0.0447,
+   "tier": "fun"
+  }
+ ],
+ "legs": [
+  {
+   "match_id": 2043497,
+   "num": "周四001",
+   "league": "欧协联",
+   "home": "贝红星",
+   "away": "特拉布宗",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "胜平负",
+   "pick": "主胜",
+   "sp": 2.11,
+   "p": 0.4396,
+   "ev": -0.0724,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043497,
+   "num": "周四001",
+   "league": "欧协联",
+   "home": "贝红星",
+   "away": "特拉布宗",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "胜平负",
+   "pick": "平",
+   "sp": 3.3,
+   "p": 0.2565,
+   "ev": -0.1536,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043497,
+   "num": "周四001",
+   "league": "欧协联",
+   "home": "贝红星",
+   "away": "特拉布宗",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "胜平负",
+   "pick": "客胜",
+   "sp": 2.76,
+   "p": 0.3039,
+   "ev": -0.1612,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043497,
+   "num": "周四001",
+   "league": "欧协联",
+   "home": "贝红星",
+   "away": "特拉布宗",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-1)",
+   "pick": "主胜",
+   "sp": 4.47,
+   "p": 0.2182,
+   "ev": -0.0245,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.5,
+    1.2
+   ]
+  },
+  {
+   "match_id": 2043497,
+   "num": "周四001",
+   "league": "欧协联",
+   "home": "贝红星",
+   "away": "特拉布宗",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-1)",
+   "pick": "平",
+   "sp": 3.75,
+   "p": 0.2232,
+   "ev": -0.1629,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.5,
+    1.2
+   ]
+  },
+  {
+   "match_id": 2043497,
+   "num": "周四001",
+   "league": "欧协联",
+   "home": "贝红星",
+   "away": "特拉布宗",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-1)",
+   "pick": "客胜",
+   "sp": 1.54,
+   "p": 0.5585,
+   "ev": -0.1399,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.5,
+    1.2
+   ]
+  },
+  {
+   "match_id": 2043500,
+   "num": "周四004",
+   "league": "欧协联",
+   "home": "亚特兰大",
+   "away": "米亚尔比",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-2)",
+   "pick": "主胜",
+   "sp": 1.94,
+   "p": 0.4107,
+   "ev": -0.2032,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    2.85,
+    0.65
+   ]
+  },
+  {
+   "match_id": 2043500,
+   "num": "周四004",
+   "league": "欧协联",
+   "home": "亚特兰大",
+   "away": "米亚尔比",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-2)",
+   "pick": "平",
+   "sp": 4.1,
+   "p": 0.2182,
+   "ev": -0.1052,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    2.85,
+    0.65
+   ]
+  },
+  {
+   "match_id": 2043500,
+   "num": "周四004",
+   "league": "欧协联",
+   "home": "亚特兰大",
+   "away": "米亚尔比",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-2)",
+   "pick": "客胜",
+   "sp": 2.63,
+   "p": 0.3709,
+   "ev": -0.0247,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    2.85,
+    0.65
+   ]
+  },
+  {
+   "match_id": 2043495,
+   "num": "周四006",
+   "league": "欧协联",
+   "home": "摩纳哥",
+   "away": "红色小鬼",
+   "kickoff": "12-18 04:00",
+   "source": "consensus",
+   "n_books": 13,
+   "pool": "让球(-3)",
+   "pick": "主胜",
+   "sp": 1.74,
+   "p": 0.4333,
+   "ev": -0.246,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    3.8,
+    0.5
+   ]
+  },
+  {
+   "match_id": 2043495,
+   "num": "周四006",
+   "league": "欧协联",
+   "home": "摩纳哥",
+   "away": "红色小鬼",
+   "kickoff": "12-18 04:00",
+   "source": "consensus",
+   "n_books": 13,
+   "pool": "让球(-3)",
+   "pick": "平",
+   "sp": 4.65,
+   "p": 0.1955,
+   "ev": -0.0909,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    3.8,
+    0.5
+   ]
+  },
+  {
+   "match_id": 2043495,
+   "num": "周四006",
+   "league": "欧协联",
+   "home": "摩纳哥",
+   "away": "红色小鬼",
+   "kickoff": "12-18 04:00",
+   "source": "consensus",
+   "n_books": 13,
+   "pool": "让球(-3)",
+   "pick": "客胜",
+   "sp": 2.86,
+   "p": 0.3692,
+   "ev": 0.056,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    3.8,
+    0.5
+   ]
+  },
+  {
+   "match_id": 2043496,
+   "num": "周四008",
+   "league": "欧协联",
+   "home": "阿贾克斯",
+   "away": "赫塔费",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "胜平负",
+   "pick": "主胜",
+   "sp": 1.3,
+   "p": 0.6748,
+   "ev": -0.1228,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043496,
+   "num": "周四008",
+   "league": "欧协联",
+   "home": "阿贾克斯",
+   "away": "赫塔费",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "胜平负",
+   "pick": "平",
+   "sp": 4.45,
+   "p": 0.1921,
+   "ev": -0.1452,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043496,
+   "num": "周四008",
+   "league": "欧协联",
+   "home": "阿贾克斯",
+   "away": "赫塔费",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "胜平负",
+   "pick": "客胜",
+   "sp": 6.85,
+   "p": 0.1331,
+   "ev": -0.0882,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043496,
+   "num": "周四008",
+   "league": "欧协联",
+   "home": "阿贾克斯",
+   "away": "赫塔费",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-1)",
+   "pick": "主胜",
+   "sp": 2.06,
+   "p": 0.4304,
+   "ev": -0.1133,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    2.1,
+    0.8
+   ]
+  },
+  {
+   "match_id": 2043496,
+   "num": "周四008",
+   "league": "欧协联",
+   "home": "阿贾克斯",
+   "away": "赫塔费",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-1)",
+   "pick": "平",
+   "sp": 3.4,
+   "p": 0.2439,
+   "ev": -0.1706,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    2.1,
+    0.8
+   ]
+  },
+  {
+   "match_id": 2043496,
+   "num": "周四008",
+   "league": "欧协联",
+   "home": "阿贾克斯",
+   "away": "赫塔费",
+   "kickoff": "12-18 04:00",
+   "source": "pinnacle",
+   "n_books": 15,
+   "pool": "让球(-1)",
+   "pick": "客胜",
+   "sp": 2.78,
+   "p": 0.3256,
+   "ev": -0.0948,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    2.1,
+    0.8
+   ]
+  }
+ ]
+}
