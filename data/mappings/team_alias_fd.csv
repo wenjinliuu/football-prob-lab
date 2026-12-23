@@ -13,7 +13,7 @@ team_id,cn,fd,n,n2,ratio,status
 199,克莱蒙,Clermont,40,3.0,13.333333333333334,ok
 2700,克雷莫纳,Cremonese,49,4.0,12.25,ok
 209,兰斯,Reims,129,6.0,21.5,ok
-7,切尔西,Chelsea,292,11.0,26.545454545454547,ok
+7,切尔西,Chelsea,293,11.0,26.636363636363637,ok
 121,切沃,Chievo,47,4.0,11.75,ok
 49,利兹联,Leeds,123,6.0,20.5,ok
 11,利物浦,Liverpool,288,12.0,24.0,ok
@@ -90,7 +90,7 @@ team_id,cn,fd,n,n2,ratio,status
 679,比利亚雷,Villarreal,257,8.0,32.125,ok
 138,比勒费,Bielefeld,38,5.0,7.6,ok
 2448,比萨,Pisa,36,3.0,12.0,ok
-506,毕尔巴鄂,Ath Bilbao,253,10.0,25.3,ok
+506,毕尔巴鄂,Ath Bilbao,254,10.0,25.4,ok
 8,水晶宫,Crystal Palace,270,12.0,22.5,ok
 142,汉堡,Hamburg,62,3.0,20.666666666666668,ok
 143,汉诺威96,Hannover,42,2.0,21.0,ok
@@ -113,7 +113,7 @@ team_id,cn,fd,n,n2,ratio,status
 208,第戎,Dijon,83,4.0,20.75,ok
 149,纽伦堡,Nurnberg,27,3.0,9.0,ok
 15,纽卡斯尔,Newcastle,270,8.0,33.75,ok
-2,维拉,Aston Villa,212,10.0,21.2,ok
+2,维拉,Aston Villa,213,10.0,21.3,ok
 1639,维罗纳,Verona,189,10.0,18.9,ok
 476,罗德兹,Metz,1,1.0,1.0,review
 132,罗马,Roma,274,12.0,22.833333333333332,ok
@@ -136,7 +136,7 @@ team_id,cn,fd,n,n2,ratio,status
 16,诺维奇,Norwich,40,2.0,20.0,ok
 58,谢菲联,Sheffield United,76,5.0,15.2,ok
 2549,贝内文托,Benevento,42,2.0,21.0,ok
-505,贝蒂斯,Betis,255,10.0,25.5,ok
+505,贝蒂斯,Betis,256,10.0,25.6,ok
 2400,费拉拉,Spal,72,6.0,12.0,ok
 511,赫塔费,Getafe,243,10.0,24.3,ok
 76,赫尔城,Hull,15,3.0,5.0,ok
