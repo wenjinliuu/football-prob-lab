@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-31-2",
+ "generated_at": "2026-12-31T04:17:57+00:00",
+ "inputs": {
+  "sporttery_calc": "calc__2026-12-31T04-17-12-704Z.json",
+  "sporttery_fetched_at": "2026-12-31 04:17:12.704000+00:00",
+  "odds_api_stamp": "2026-12-31T04-17-12-704Z.json",
+  "odds_fetched_at": "2026-12-31 04:17:26.006000+00:00",
+  "gap_minutes": 0.2
+ },
+ "coverage": {
+  "selling_focus": 1,
+  "matched": 1,
+  "unmatched": []
+ },
+ "tickets": [],
+ "legs": [
+  {
+   "match_id": 2043834,
+   "num": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "kickoff": "01-02 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "胜平负",
+   "pick": "主胜",
+   "sp": 1.68,
+   "p": 0.5312,
+   "ev": -0.1075,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043834,
+   "num": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "kickoff": "01-02 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "胜平负",
+   "pick": "平",
+   "sp": 3.25,
+   "p": 0.2661,
+   "ev": -0.1352,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043834,
+   "num": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "kickoff": "01-02 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "胜平负",
+   "pick": "客胜",
+   "sp": 4.25,
+   "p": 0.2027,
+   "ev": -0.1386,
+   "single": false,
+   "shadow": false,
+   "lambda": null
+  },
+  {
+   "match_id": 2043834,
+   "num": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "kickoff": "01-02 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "让球(-1)",
+   "pick": "主胜",
+   "sp": 3.35,
+   "p": 0.2646,
+   "ev": -0.1137,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.45,
+    0.8
+   ]
+  },
+  {
+   "match_id": 2043834,
+   "num": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "kickoff": "01-02 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "让球(-1)",
+   "pick": "平",
+   "sp": 3.25,
+   "p": 0.2604,
+   "ev": -0.1538,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.45,
+    0.8
+   ]
+  },
+  {
+   "match_id": 2043834,
+   "num": "周五009",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "埃弗顿",
+   "kickoff": "01-02 04:00",
+   "source": "pinnacle",
+   "n_books": 24,
+   "pool": "让球(-1)",
+   "pick": "客胜",
+   "sp": 1.88,
+   "p": 0.4751,
+   "ev": -0.1068,
+   "single": false,
+   "shadow": false,
+   "lambda": [
+    1.45,
+    0.8
+   ]
+  }
+ ],
+ "supplement_of": "2026-12-31.json"
+}
